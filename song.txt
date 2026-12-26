@@ -1,0 +1,6 @@
+<< 'EOF'
+hello
+hai
+goodmorning
+EOF
+q
